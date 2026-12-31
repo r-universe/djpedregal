@@ -5,6 +5,9 @@
 [submodule "UComp"]
 	path = UComp
 	url = https://github.com/cran/UComp
+[submodule "tsengine"]
+	path = tsengine
+	url = https://github.com/djpedregal/tsengine
 [submodule "tsexplorer"]
 	path = tsexplorer
 	url = https://github.com/djpedregal/tsexplorer
